@@ -1,0 +1,212 @@
+<!DOCTYPE html >
+<html lang="es"><head>
+	<title>Actualiza Contraseña</title>
+	<meta charset="utf-8">
+	<style type="text/css">.footer-cont{
+                width:24%;
+                display: inline-block;
+                font-size: 14px;
+            }
+            .footer-cont a{
+                font-size: 12px;
+                letter-spacing: 0.4px;
+                color:#ffffff
+            }
+            .email-footer span{
+                border-right: 1px solid #ffffff;
+                height: 21px;
+                font-size: 19px;
+                
+            }
+			
+			#actualizar {
+				text-decoration: solid;
+			}
+			
+			#dudas {
+				font-weight: bold;
+				text-decoration: none; 
+				color: #32414a;
+			}
+			
+			.msgs {
+				font-family:Arial;
+				Helvetica, sans-serif;
+			}
+            
+			#aviso {
+				font-family:Arial;
+				Helvetica, sans-serif;
+			}
+			
+			#terminos {
+				font-family:Arial, 
+				Helvetica, sans-serif;
+			}
+			
+            @media (max-width: 520px) {
+                .header-logo img{
+                    width:80px !important;
+                    margin-top: 10px !important;
+                    margin-bottom: 17px !important;
+                }
+                .body-title h1{
+                    font-size: 22px !important;
+                    margin-top: 40px !important;
+                }
+                .body-subtitle h2{
+                    margin-top: 10px !important;
+                }
+                .body-button td{
+                    padding-top: 30px!important;
+                }
+                .apps-text,.apps-apps{
+                    width: 100% !important;
+                }
+                .apps-apps{
+                    max-width: 230px;
+                }
+                .apps-text h2{
+                    font-size: 20px!important;
+                }
+                .apps-text p{
+                    font-size: 12px!important;
+                    font-weight: 500!important;
+                }
+                .apps-apps .ios{
+                    width: 95px !important;
+                }
+                .apps-apps .android{
+                    width: 114px !important;
+                }
+                .apps-cont{
+                    padding: 15px 10px !important;
+                }
+                .service-containers div{
+                    width:49% !important;
+                }
+                .service-containers div p{
+                    margin-bottom: 20px !important;
+                }
+                .service-containers img{
+                    width:22px !important;
+                }
+                .email-social span{
+                    display:block!important;
+                    margin-bottom: 10px !important;
+                }
+            }   
+            @media (max-width:601px){
+                .footer-cont{
+                    width:49% !important;
+                    margin: 20px 0;
+                }
+                .resp-hide{
+                    display:none !important;
+                }
+                .footer-td{
+                    padding: 0 15px!important;
+                }
+            }
+            @media (max-width:319px){
+                .footer-cont{
+                    width:48% !important;
+                    margin: 15px 0;
+                }
+                .email-terms{
+                    font-size: 11px;
+                    text-align: center;
+                    width: 300px;
+                    margin-top: 20px
+                }
+            }
+	</style>
+</head>
+<body style="overflow-x:hidden;margin: 0 auto;">
+<table style="border-collapse:collapse;margin-top:25px;width:100%;" cellspacing="0">
+    <tbody style="background-color:#f7f9fa;">
+        <tr class="email-header">
+            <td style="padding:0px 20px 0px 20px;text-align:center;">
+                <div style="min-width:244px;width:100%;">
+                    <p style="color:#32414a;font-family:Arial, Helvetica, sans-serif;font-size:10px;font-weight:lighter;letter-spacing:0.44px;margin-top:0px;">
+                        ¡Gracias por continuar con nosotros y sumarte al nuevo sitio de ADO!
+                    </p>
+                </div>
+            </td>
+        </tr>
+        <tr class="header-logo" style="width:100%;">
+            <td style="text-align:center;">
+                <img class="image_resized" style="margin-bottom:30px;margin-top:20px;width:80px;" src="https://mobility.ado.com.mx/file/general/template-ado-red.png" alt="ADO Logo">
+            </td>
+        </tr>
+        <tr class="body-image" style="background-color:transparent;">
+            <td style="padding-top:40px;text-align:center;">
+                <img class="image_resized" style="margin-top:20px;margin:0;width:120px;" src="https://ccstore-stage-zcja.oracleoutsourcing.com//ccstore/v1/images/?source=/images/pwdUpdate.png">
+            </td>
+        </tr>
+        <tr class="body-title" style="background-color:transparent;">
+            <td style="padding:0 20px;text-align:center;">
+                <h1 style="color:#32414a;font-family:Rams, Arial, Helvetica, sans-serif;font-size:18px;margin-top:16px;margin:0;">
+                    <strong>Hola ${user.displayName}</strong>
+                </h1>
+            </td>
+        </tr>
+        <tr class="email-header" style="text-align:center;">
+            <td style="padding:10px 20px 10px 20px;text-align:center;">
+                <div style="margin:0 auto;max-width:520px;width:100%;">
+                    <p style="color:#32414a;font-family:Roboto, Arial, Helvetica, sans-serif;font-size:14px;font-weight:500;letter-spacing:0px;margin-top:20px;">
+                        Te invitamos a actualizar la contraseña para seguir disfrutando de los beneficios de ser un usuario registrado.
+                    </p>
+                    <p style="color:#32414a;font-family:Roboto, Arial, Helvetica, sans-serif;font-size:14px;font-weight:500;letter-spacing:0px;margin-top:20px;">
+                        A continuación, da clic en el botón y comienza a planear tu gran aventura.
+                    </p>
+                </div>
+            </td>
+        </tr>
+        <tr class="body-button" style="background-color:transparent;width:100%;">
+            <td style="padding-top:10px;text-align:center;">
+                <div style="background-color:#50B2A4;border-radius:4px;color:white;height:48px;margin:0 auto;padding-top:5px;width:303px;">
+                    <h2 style="color:white;font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:lighter;letter-spacing:4px;">
+                        <a style="color:white;" href="https://api.ecommerce.mobilityado.com:12443/pwd?token=${userToken}" id="actualizar">ACTUALIZAR CONTRASEÑA</a>
+                    </h2>
+                </div>
+            </td>
+        </tr>
+        <tr style="background-color:transparent;width:100%;">
+            <td style="color:#32414a;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:normal;padding:30px 0px 50px 0px;text-align:center;">
+                ¿Dudas? Comunícate a nuestro Centro de Atención a Clientes <a href="https://hola.ado.com.mx/" id="dudas"><strong>HOLA</strong></a>.
+            </td>
+        </tr>
+        <tr class="email-terms" style="background-color:#32414a;text-align:center;width:100%;">
+            <td style="color:white;padding:10px 20px 10px 20px;">
+                <div style="margin:0 auto;max-width:520px;">
+                    <p style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:10px;font-stretch:normal;font-style:normal;font-weight:normal;letter-spacing:normal;line-height:1.45;margin-top:20px;text-align:center;">
+                        La información contenida en este mensaje es confidencial y privada, está protegida por secreto profesional y está destinada únicamente para el uso de la(s) persona(s) arriba indicada(s). Está estrictamente prohibida cualquier difusión, distribución, impresión, edición no autorizada, o copia de este mensaje. Si ha recibido esta comunicación o copia de este mensaje por error, favor de desecharlo permanentemente o destruirlo inmediatamente.
+                    </p>
+                    <p style="font-size:12px;font-weight:500;line-height:1.14;margin-top:15px;">
+                        <a class="msgs" style="color:#ffffff;" id="nosolicito"><u>¿No solicitaste este correo? Omite este mensaje.</u></a>
+                    </p>
+                </div>
+            </td>
+        </tr>
+        <tr class="email-footer" style="background-color:#c8102e;width:100%;">
+            <td class="footer-td" style="color:#ffffff;padding:0 52px;text-align:center;">
+                <div style="font-size:0;margin:0 auto;padding:25px 0;width:100%;">
+                    <div class="footer-cont">
+                        <a class="msgs" href="https://mobility.ado.com.mx/aviso-de-privacidad" id="aviso">Aviso de Privacidad</a>
+                    </div>
+                    <div class="footer-cont">
+                        <a class="msgs" href="https://mobility.ado.com.mx/terminos-y-condiciones" id="terminos">Términos y Condiciones</a>
+                    </div>
+                    <div class="footer-cont">
+                        <a class="msgs" href="https://hola.ado.com.mx/">Visita nuestro Centro de Ayuda</a>
+                    </div>
+                    <div class="footer-cont">
+                        <a class="msgs" href="https://mobility.ado.com.mx">mobility.ado.com.mx</a>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</body></html>
